@@ -70,7 +70,7 @@ export default async function TagsPage({ searchParams }: TagsPageProps) {
         {tag ? (
           <>
             <h1 className="mt-8 text-4xl font-bold tracking-tight text-gray-900 lg:text-5xl">
-              Contenus sur « {activeTag?.name ?? tag} "
+              Contenus sur « {activeTag?.name ?? tag} »
             </h1>
 
             <p className="mt-5 max-w-3xl text-lg leading-8 text-gray-600">

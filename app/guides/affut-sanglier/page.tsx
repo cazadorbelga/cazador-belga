@@ -269,7 +269,7 @@ export default function GuideAffutSanglier() {
 
               <ul className="mt-3 space-y-2 leading-8 text-gray-700">
                 <li>Forêt et cultures</li>
-                <li>Barranco et cultures</li>
+                <li>Barranco (lit de rivière) et cultures</li>
                 <li>Sorties de forêt</li>
                 <li>Vignes</li>
                 <li>Amandiers</li>
@@ -348,8 +348,9 @@ export default function GuideAffutSanglier() {
             </p>
 
             <p className="mt-6 leading-8 text-gray-700">
-              Je privilégie également un endroit relativement plat afin d'être
-              confortablement installé.
+              Je privilégie également un endroit en hauteur (pour un tir
+              fichant) et relativement plat afin d'être confortablement
+              installé.
             </p>
 
             <p className="mt-6 leading-8 text-gray-700">
@@ -551,7 +552,7 @@ export default function GuideAffutSanglier() {
 
               <ul className="mt-3 space-y-3">
                 <li className="relative pl-6 leading-8 text-gray-700 before:absolute before:left-0 before:top-[0.7rem] before:h-2 before:w-2 before:rounded-full before:bg-green-600">
-                  Jumelles Soloniaq 10×42
+                  Jumelles Solognac 10×42
                 </li>
 
                 <li className="relative pl-6 leading-8 text-gray-700 before:absolute before:left-0 before:top-[0.7rem] before:h-2 before:w-2 before:rounded-full before:bg-green-600">
@@ -626,21 +627,21 @@ export default function GuideAffutSanglier() {
             </GuideNotice>
 
             {/* IMAGE — photo de ton équipement */}
-            {/*
+
             <figure className="my-10">
               <div className="overflow-hidden rounded-2xl border border-gray-100 shadow-sm">
                 <ZoomableImage
-                  src="/images/guides/affut/materiel.jpg"
+                  src="/images/guides/materiel.jpg"
                   alt="Mon matériel d'affût"
                   width={1600}
                   height={900}
+                  loading="eager"
                 />
               </div>
               <figcaption className="mt-3 text-center text-sm italic leading-6 text-gray-500">
-                Une partie du matériel que j'emporte lors de mes affûts.
+                Montage carabine
               </figcaption>
             </figure>
-            */}
 
             <p className="mt-6 leading-8 text-gray-700">
               Cette partie du guide évoluera progressivement. Certains de ces
@@ -713,7 +714,21 @@ export default function GuideAffutSanglier() {
               changer, donc je ne considère jamais sa direction comme acquise.
             </p>
 
-            {/* IMAGE — capture Google Maps à ajouter */}
+            <figure className="my-10">
+              <div className="overflow-hidden rounded-2xl border border-gray-100 shadow-sm">
+                <ZoomableImage
+                  src="/images/guides/reglagetourelle.jpg"
+                  alt="Mon matériel d'affût"
+                  width={1600}
+                  height={900}
+                  loading="eager"
+                />
+              </div>
+              <figcaption className="mt-3 text-center text-sm italic leading-6 text-gray-500">
+                Voici les étiquettes que j'ai placées sur ma tourelle
+                balistique.
+              </figcaption>
+            </figure>
           </GuideSection>
 
           {/* ========================================

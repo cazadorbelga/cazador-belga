@@ -71,26 +71,8 @@ export default async function ArticlesPage({
 
                     {/* Contenu */}
                     <div className="flex flex-1 flex-col p-8">
-                      {/* Tags */}
-                      <div className="flex h-8 items-center gap-2 overflow-hidden">
-                        {article.tags.slice(0, 2).map((tag) => (
-                          <span
-                            key={tag}
-                            className="shrink-0 whitespace-nowrap rounded-full border border-gray-200 px-3 py-1 text-xs text-gray-600"
-                          >
-                            {tag}
-                          </span>
-                        ))}
-
-                        {article.tags.length > 2 && (
-                          <span className="shrink-0 whitespace-nowrap rounded-full border border-gray-200 px-3 py-1 text-xs font-medium text-gray-500">
-                            +{article.tags.length - 2}
-                          </span>
-                        )}
-                      </div>
-
                       {/* Temps de lecture */}
-                      <span className="mt-5 text-sm text-gray-500">
+                      <span className="mt-2 text-sm text-gray-500">
                         {article.readingTime} de lecture
                       </span>
 

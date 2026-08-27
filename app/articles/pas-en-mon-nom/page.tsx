@@ -26,13 +26,13 @@ export default function ArticlePage() {
             title="Pas en mon nom !"
             description="Peste porcine africaine, sangliers et gestion de la faune sauvage : il est temps de sortir de la logique de destruction."
             author="Simon Leroy"
-            readingTime="15 min"
+            readingTime="20 min"
             date="Août 2026"
             tags={[
-              "Peste porcine africaine",
-              "Sanglier",
-              "Administratif",
-              "Politique",
+              "peste-porcine-africaine",
+              "sanglier",
+              "administratif",
+              "politique",
             ]}
           />
         </div>
@@ -293,11 +293,12 @@ export default function ArticlePage() {
               </p>
 
               <p className="mt-6 leading-8 text-gray-700">
-                L'EFSA souligne d'ailleurs l'importance de la surveillance
-                passive : en 2025, la recherche des animaux morts a permis de
-                détecter 73 % des foyers de PPA chez les sangliers dans l'Union
-                européenne. L'autorité recommande donc de continuer à donner une
-                priorité importante à cette surveillance <em>(EFSA, 2026)</em>.
+                L'EFSA (European Food Safety Authority) souligne d'ailleurs
+                l'importance de la surveillance passive : en 2025, la recherche
+                des animaux morts a permis de détecter 73 % des foyers de PPA
+                chez les sangliers dans l'Union européenne. L'autorité
+                recommande donc de continuer à donner une priorité importante à
+                cette surveillance <em>(EFSA, 2026)</em>.
               </p>
 
               <div className="my-10 rounded-2xl border border-green-100 bg-green-50 px-6 py-6">
