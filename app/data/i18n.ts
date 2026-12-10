@@ -70,3 +70,23 @@ export function getLocalizedPath(path: string, locale: Locale): string {
 
   return `${prefix}${path.startsWith("/") ? path : `/${path}`}`;
 }
+export const localizedRoutes = {
+  fr: {
+    guides: "guides",
+    articles: "articles",
+    contact: "contact",
+    about: "a-propos",
+  },
+  es: {
+    guides: "guias",
+    articles: "articulos",
+    contact: "contacto",
+    about: "sobre-mi",
+  },
+  en: {
+    guides: "guides",
+    articles: "articles",
+    contact: "contact",
+    about: "about",
+  },
+} as const;
